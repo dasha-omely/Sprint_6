@@ -1,0 +1,17 @@
+from selenium.webdriver.common.by import By
+
+RENT_HEADER = [By.XPATH, "//div[text()='Про аренду']"]
+DATEPICKER_INPUT = [By.XPATH, "//input[@placeholder='* Когда привезти самокат']"]
+NEXT_MONTH_BUTTON = [By.CLASS_NAME, 'react-datepicker__navigation--next']
+DAY_004_BUTTON = [By.CSS_SELECTOR, '.react-datepicker__day--004:not(.react-datepicker__day--outside-month)']
+DAY_010_BUTTON = [By.CSS_SELECTOR, '.react-datepicker__day--010:not(.react-datepicker__day--outside-month)']
+DROP_DOWN_BUTTON = [By.CLASS_NAME, 'Dropdown-control']
+ONE_DAY_OPTION = [By.XPATH, "//div[@role='option' and text()='сутки']"]
+TWO_DAYS_OPTION = [By.XPATH, "//div[@role='option' and text()='двое суток']"]
+BLACK_COLOR_CHECKBOX = [By.ID, 'black']
+GREY_COLOR_CHECKBOX = [By.ID, 'grey']
+COMMENT_INPUT = [By.XPATH, "//input[@placeholder='Комментарий для курьера']"]
+ORDER_BUTTON_3 = [By.XPATH, "//button[text()='Заказать' and contains(@class, 'Button_Middle')]"]
+CONFIRM_ORDER_BUTTON = [By.XPATH, "//button[text()='Да']"]
+ORDER_MODAL_HEADER = [By.XPATH, "//div[contains(@class, 'Order_ModalHeader')" " and contains(., 'Заказ оформлен')]"]
+SEE_STATUS_BUTTON = [By.XPATH, "//button[text()='Посмотреть статус']"]
